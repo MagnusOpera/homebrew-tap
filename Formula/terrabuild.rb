@@ -2,21 +2,21 @@
 class Terrabuild < Formula
   desc "Seamless CI/CD tool for building and deploying monorepos."
   homepage "https://terrabuild.io"
-  version "0.211.6"
+  version "0.212.1"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.211.6/terrabuild-0.211.6-darwin-arm64.zip"
-    sha256 "f6c9c65abf29cc4d3c0e7a90e3ee06e2aee0b93f7a2732dc15bdc1ae38913339"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1/terrabuild-0.212.1-darwin-arm64.zip"
+    sha256 "447743a79205717a17ca01dfed2fffa16812477e40f87e4b3e0997fd63f626ca"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.211.6/terrabuild-0.211.6-linux-x64.zip"
-    sha256 "2b78c635fc990d60ad10fbb2ba957021668dd13ffccd8224aedd78094c86293a"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1/terrabuild-0.212.1-linux-x64.zip"
+    sha256 "6569a95a4872d6d2934267b5d8d85cb757e247cc5f43f002ca91d38ec4fc6dc1"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.211.6/terrabuild-0.211.6-linux-arm64.zip"
-    sha256 "1d4a10b63721e047e6305c67d0eda50e5a325ed126c319546e78c46222514bde"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1/terrabuild-0.212.1-linux-arm64.zip"
+    sha256 "5a22deb639a6514eb97fc1d006b09a9e625fcf96b93c4e9871dff81f65d0d209"
   end
 
   def install
