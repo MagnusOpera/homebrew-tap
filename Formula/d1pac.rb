@@ -2,21 +2,21 @@
 class D1pac < Formula
   desc "Desired-state schema packaging CLI for Cloudflare D1"
   homepage "https://github.com/MagnusOpera/starpac"
-  version "0.8.1"
+  version "0.9.0"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.1/d1pac-0.8.1-darwin-arm64.zip"
-    sha256 "1789c09004eaee68ebeacc186abea2480a9022333c3bd16f8688dc8f443570cd"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/d1pac-0.9.0-darwin-arm64.zip"
+    sha256 "4a71f6ef813bbceb20f8192e63249cf810cafb0bf510edbbb13f86909610f57e"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.1/d1pac-0.8.1-linux-arm64.zip"
-    sha256 "4391b9c99335ec05f0645141c77975654f98b012c73812c7eaff4ae3714c8b93"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/d1pac-0.9.0-linux-arm64.zip"
+    sha256 "11c1a0a79dc89ac8e0ca20b42b46bf4a646f826b9af8b152c09bf49a1899a06b"
   end
 
   if OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.1/d1pac-0.8.1-linux-x64.zip"
-    sha256 "9cb5c550e5b36cb3c3ff8f596823a8c3bebec47f71773214927f3fc6f309b937"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/d1pac-0.9.0-linux-x64.zip"
+    sha256 "cdd55de8423c9d036c742473dbbfd5e521cdc32a044d3ddc64a4ba2bd6cf8097"
   end
 
   def install
