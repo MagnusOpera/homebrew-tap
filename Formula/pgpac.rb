@@ -2,21 +2,21 @@
 class Pgpac < Formula
   desc "Go-first PostgreSQL schema packaging CLI"
   homepage "https://github.com/MagnusOpera/starpac"
-  version "0.8.0"
+  version "0.9.0"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.0/pgpac-0.8.0-darwin-arm64.zip"
-    sha256 "7555379c8c2cbb16235b311ac90fac1c56576cbabe33275c86d74de84f207027"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/pgpac-0.9.0-darwin-arm64.zip"
+    sha256 "5f571a8528d844982ab8b3c8b8c0a0d0046b73a0b53bda305c8cf9b804454acb"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.0/pgpac-0.8.0-linux-arm64.zip"
-    sha256 "b12bc0a308eabd81c15ba4ebf6420b3183730f1a0c0cfcd1ead9174970f3aa53"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/pgpac-0.9.0-linux-arm64.zip"
+    sha256 "510468a79c30c4e4c88cb43d08e9cc2b1d0dd7be9d95d7aa224d0bebcb4e553d"
   end
 
   if OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/MagnusOpera/starpac/releases/download/v0.8.0/pgpac-0.8.0-linux-x64.zip"
-    sha256 "09ef49af9da3a494bab3354fdf3e62380e5c35bef890005eb2bd4ce7128be1c8"
+    url "https://github.com/MagnusOpera/starpac/releases/download/v0.9.0/pgpac-0.9.0-linux-x64.zip"
+    sha256 "a72d07b4185dba87d470bd7bb72e7be2e89f5e4c15b2830ae0b35d9ad38f570c"
   end
 
   def install
