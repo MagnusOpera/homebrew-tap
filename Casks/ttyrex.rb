@@ -1,6 +1,6 @@
 cask "ttyrex" do
-  version "1.6.0"
-  sha256 "e48837ca1c20b5c87f81b59804d5b0e4736219d9520da00176a45100204d09ed"
+  version "1.8.0"
+  sha256 "0112d429df07e36ee64062082f41223412d7c7e3755c52acf4fbee4f57cfce66"
 
   url "https://github.com/MagnusOpera/ttyrex/releases/download/v#{version}/ttyrex-macos-arm64.zip"
   name "Ttyrex"
