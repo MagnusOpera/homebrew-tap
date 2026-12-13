@@ -2,21 +2,21 @@
 class TerrabuildNext < Formula
   desc "Seamless CI/CD tool for building and deploying monorepos."
   homepage "https://terrabuild.io"
-  version "0.212.1-next"
+  version "0.213.0-next"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1-next/terrabuild-0.212.1-next-darwin-arm64.zip"
-    sha256 "1b89776b8c136db3298712828a3f29c9d495e2e587b42d023301fc80d0dc80c5"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.213.0-next/terrabuild-0.213.0-next-darwin-arm64.zip"
+    sha256 "9bd1e78a31b16b2fafe6aec124fae870fe390f433f985c0cbe7c992c97e5df27"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1-next/terrabuild-0.212.1-next-linux-x64.zip"
-    sha256 "0d06ac4136bbb6187110c7b1aa126586812c49754f074aa43ebbb1e536406caf"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.213.0-next/terrabuild-0.213.0-next-linux-x64.zip"
+    sha256 "d44f052b01bb2a0d3ec58ba54ad7b18ab4753d5c29d101c01e30cbe922728197"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/magnusopera/terrabuild/releases/download/v0.212.1-next/terrabuild-0.212.1-next-linux-arm64.zip"
-    sha256 "a3d04572ef8541456f6f4f216372e3ed616e032786376391877efc8c1d8b4695"
+    url "https://github.com/magnusopera/terrabuild/releases/download/v0.213.0-next/terrabuild-0.213.0-next-linux-arm64.zip"
+    sha256 "e861ca90c5f582d2af9a851802f33224a60a2048d7dcfe85457e156eee6351de"
   end
 
   def install
