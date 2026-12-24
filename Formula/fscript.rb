@@ -2,21 +2,21 @@
 class Fscript < Formula
   desc "Embeddable F#/ML-style scripting language and CLI"
   homepage "https://github.com/FScriptLang/FScript"
-  version "0.98.0"
+  version "0.98.1"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.0/fscript-0.98.0-darwin-arm64.zip"
-    sha256 "c56f61dca82c6a7cf122821455f773810b7981fa98d66cdbdbcc3bcf7cce3dfd"
+    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.1/fscript-0.98.1-darwin-arm64.zip"
+    sha256 "ab4364127a8d026fad7e384c1ce6ede02a18a54a3e00b38798627a4665734a67"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.0/fscript-0.98.0-linux-x64.zip"
-    sha256 "c251c633a8051edc70165616d22cdd0c046e9bde521cad1a4852cfe5bf57cb1b"
+    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.1/fscript-0.98.1-linux-x64.zip"
+    sha256 "bbbe304f8b124778cc578cd5d7dc99b71b7d8e4152b51c487bddfd80d94dd19d"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.0/fscript-0.98.0-linux-arm64.zip"
-    sha256 "6bab728f68f725094881d87b95a862f0b60c4bff25e7fb479213cfa614c235a6"
+    url "https://github.com/FScriptLang/FScript/releases/download/v0.98.1/fscript-0.98.1-linux-arm64.zip"
+    sha256 "c13561e0ebe426417a351fca17d98a75388fb91e88267527ff99e9228cc1c4d9"
   end
 
   def install
